@@ -112,7 +112,7 @@
                 "border_style": "all",
                 "input_style": "custom",
                 "border_width": 1,
-                "border_radius": 100,
+                "border_radius": 0,
                 "input_background_color": "{{ settings.color_palette.color1 }}",
                 "input_border_color": "",
                 "input_type_preset": "paragraph",
@@ -208,11 +208,12 @@
         "social_icons": {
           "type": "social-links",
           "settings": {
-            "facebook_url": "https://www.facebook.com",
-            "instagram_url": "https://www.instagram.com",
-            "youtube_url": "https://www.youtube.com",
-            "tiktok_url": "https://www.tiktok.com",
-            "twitter_url": "https://www.twitter.com"
+            "instagram_url": "https://www.instagram.com/azurverdeart/",
+            "pinterest_url": "https://www.pinterest.com/azurverdeart/",
+            "facebook_url": "",
+            "youtube_url": "",
+            "tiktok_url": "",
+            "twitter_url": ""
           }
         }
       },
