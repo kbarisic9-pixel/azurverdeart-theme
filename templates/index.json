@@ -14,8 +14,8 @@
       "settings": {
         "media_type_1": "image",
         "image_1": "shopify://shop_images/56edb644-970a-489d-ae70-f93e6c2254d4.png",
-        "section_width": "full-width",
-        "section_height": "large",
+        "section_width": "page-width",
+        "section_height": "full-screen",
         "horizontal_alignment_flex_direction_column": "flex-start",
         "vertical_alignment_flex_direction_column": "flex-end",
         "gap": 20,
@@ -24,7 +24,7 @@
         "gradient_direction": "to top",
         "overlay_color": "#1B2428A6",
         "padding-block-start": 64,
-        "padding-block-end": 64
+        "padding-block-end": 80
       },
       "blocks": {
         "hero_heading": {
