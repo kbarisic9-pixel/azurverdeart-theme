@@ -2,6 +2,10 @@
   assign block_settings = block.settings
   assign menu = block_settings.menu
   assign heading = block_settings.heading
+  assign menu_title = menu.title
+  if block_settings.hide_heading
+    assign menu_title = ""
+  endif
   assign show_as_accordion = block_settings.show_as_accordion
   if show_as_accordion == true and block_settings.accordion_dividers == true
     assign dividers_enabled = true
@@ -46,10 +50,10 @@
       {% endif %}
       {{ block.shopify_attributes }}
     >
-      <summary class="menu__heading{% if heading == blank and menu.title == blank %} menu__heading--empty{% endif %} {{ block_settings.heading_preset }}">
-        <span class="menu__heading__default">{{ heading | default: menu.title }}</span>
+      <summary class="menu__heading{% if heading == blank and menu_title == blank %} menu__heading--empty{% endif %} {{ block_settings.heading_preset }}">
+        <span class="menu__heading__default">{{ heading | default: menu_title }}</span>
         <span class="menu__heading__accordion">
-          {{ heading | default: menu.title }}
+          {{ heading | default: menu_title }}
           {% if block_settings.accordion_icon == 'plus' %}
             <span class="menu__heading__toggle svg-wrapper icon-plus">
               {{- 'icon-plus.svg' | inline_asset_content -}}
@@ -164,6 +168,12 @@
       "type": "text",
       "id": "heading",
       "label": "t:settings.heading"
+    },
+    {
+      "type": "checkbox",
+      "id": "hide_heading",
+      "label": "Hide menu name as heading",
+      "default": false
     },
     {
       "type": "header",
